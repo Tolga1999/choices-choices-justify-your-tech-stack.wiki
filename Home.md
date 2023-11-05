@@ -17,3 +17,7 @@ De doelgroep voor Vervoerregio Amsterdam zijn interne gebruikers, de gebruikers 
 - Hot Module Replacement (HMR): Nuxt.js maakt gebruik van Webpack en HMR voor een prettige ontwikkelingservaring, waardoor realtime updates tijdens de ontwikkeling mogelijk zijn zonder handmatige paginavernieuwing.
 
 ## Content management experience (CX)
+
+- Content module: Nuxt.js bevat content module, die het beheer van inhoud binnen uw applicatie vereenvoudigt. Hiermee kunnen content managers inhoud creëren, bijwerken en verwijderen zonder toegang tot de codebase.
+- Flexibele gegevensbronnen: inhoud kan afkomstig zijn van verschillende plaatsen, zoals Markdown-bestanden, JSON of een API, waardoor deze veelzijdig is voor verschillende gebruiksscenario's.
+- Aanpasbare templates/layouts: Contentmanagers kunnen aangepaste templates/layouts definiëren voor verschillende inhoudstypen, waardoor flexibiliteit ontstaat in de manier waarop inhoud wordt weergegeven.

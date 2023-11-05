@@ -10,4 +10,10 @@ De doelgroep voor Vervoerregio Amsterdam zijn interne gebruikers, de gebruikers 
 
 ## Developer experience (DX)
 
+- Eenvoudige installatie: Nuxt.js biedt een eenvoudig installatieproces en projectstructuur. Ontwikkelaars kunnen snel nieuwe applicaties maken met verstandige standaardinstellingen en configuratie-opties.
+- Vue.js-integratie: Nuxt.js is bovenop Vue.js gebouwd, wat betekent dat ontwikkelaars de voordelen krijgen van de component gebaseerde architectuur van Vue, waardoor het eenvoudig wordt om modules en herbruikbare UI-componenten te creëren.
+- Routing en lay-outs: Nuxt.js vereenvoudigt het routering- en lay-outbeheer. Ontwikkelaars kunnen routes en lay-outs definiëren om de structuur van hun applicatie te organiseren, waardoor een consistente en onderhoudbare codebasis mogelijk wordt.
+- Middleware: Nuxt.js ondersteunt middleware-functies waarmee ontwikkelaars code kunnen uitvoeren voordat een pagina wordt weergegeven, waardoor het handig is voor taken als authenticatie en het ophalen van gegevens.
+- Hot Module Replacement (HMR): Nuxt.js maakt gebruik van Webpack en HMR voor een prettige ontwikkelingservaring, waardoor realtime updates tijdens de ontwikkeling mogelijk zijn zonder handmatige paginavernieuwing.
+
 ## Content management experience (CX)
